@@ -10,6 +10,7 @@ Objectives: Develop an understanding of how visitors might want to engage with 3
 •	What visitors think can be learned from handling a 3D printed part of the museum 
 •	What materials visitors would like to see 3D prints in
 •	What other contexts have visitors been exposed to 3D prints
+
 Students:
 •	Silvia Bacchelli (Comm Arts)
 •	Nathaly Guevara (Architecture)
@@ -26,17 +27,21 @@ Schedule:
 
 Study Sample
 •	Random sample of visitors. Hoping to achieve a minimum of 40 participants
+
 Materials
 •	3 Data enabled iPads (2 for survey and 1 for virtual model of the Barge)
 •	I six foot table with blue table cloth
 •	Survey Monkey link on iPads and link for sketchfab https://sketchfab.com/models/0ab1be78d90046a0b603b1bd4b711a79 
-https://www.surveymonkey.com/r/3dprintfiumbus 
+        https://www.surveymonkey.com/r/3dprintfiumbus 
 •	FIU Project name tags
 •	MakerBot Mini 3D Printer
- Timeline
+ 
+Timeline
 •	November: Conduct survey and complete by November 11,12,13, 2017 (10am – 1pm)
-•	November: Conduct survey analysis with Survey Monkey tools including word cloud by November 17, 2017. Disseminate data report to team members
-•	November 17, 2017: Convene conference call to discuss any relevant findings and discuss the need for any other possible survey implementations. 
+•	November: Conduct survey analysis with Survey Monkey tools including word cloud by November 17, 2017. Disseminate 
+        data report to team members
+•	November 17, 2017: Convene conference call to discuss any relevant findings and discuss the need for any other 
+        possible survey implementations. 
 Process and Approach
 •	Enable “Find My Device” option on iPads
 •	Inform staff specifically security of project
@@ -64,6 +69,7 @@ Yes?! Wonderful. Thanks for participating! (Introduce yourself).
 Survey Scenario: There are 2 3D prints of the aspects of the Barge next to a virtual rendering of the barge on an iPad
 Visitors are welcome to look at and manipulate either iPad and or 3D prints. Visitors are told that as part of a Knight Foundation Grant the museum is trying to learn about how visitors might use various 3D prints along with the virtual 3D environments on the iPad.  
 Visitors are asked:
+
 •	Which format attracted you first?
 •	What attracted you to this format?
 •	Is this your first time visiting the museum?
